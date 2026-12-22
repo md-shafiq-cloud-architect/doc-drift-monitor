@@ -1,0 +1,326 @@
+[
+  {
+    "name": "1. Refining IAM Permissions Like A Pro",
+    "url": "https://catalog.workshops.aws/refining-iam-permissions-like-a-pro/en-US"
+  },
+  {
+    "name": "4. IAM Identity Center: Generative AI Access",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-private-and-secure-enterprise-generative-ai-apps-with-amazon-q-business-and-aws-iam-identity-center/"
+  },
+  {
+    "name": "7. IAM JSON Policy Element Reference",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html"
+  },
+  {
+    "name": "10. Delegate Access Across AWS Accounts Using IAM Roles",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/tutorial_cross-account-with-roles.html"
+  },
+  {
+    "name": "19. AWS Organizations User Guide",
+    "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_introduction.html"
+  },
+  {
+    "name": "20. AWS Control Tower User Guide",
+    "url": "https://docs.aws.amazon.com/controltower/"
+  },
+  {
+    "name": "28. Least Privilege with IAM Access Analyzer",
+    "url": "https://catalog.workshops.aws/lp-aa/en-US"
+  },
+  {
+    "name": "35.1. AWS IAM Access Analyzer User Guide",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html"
+  },
+  {
+    "name": "35.2. AWS IAM Policy Evaluation Logic",
+    "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html"
+  },
+  {
+    "name": "2. Integrating IAM Access Analyzer into CI/CD",
+    "url": "https://aws.amazon.com/blogs/security/how-to-integrate-aws-iam-access-analyzer-in-your-ci-cd-pipeline/"
+  },
+  {
+    "name": "6. How AWS CloudFormation Works",
+    "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-whatis-howdoesitwork.html"
+  },
+  {
+    "name": "8. AWS CLI Command Reference",
+    "url": "https://docs.aws.amazon.com/cli/latest/"
+  },
+  {
+    "name": "18. AWS CloudFormation Best Practices",
+    "url": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/best-practices.html"
+  },
+  {
+    "name": "11. AWS CloudHSM User Guide",
+    "url": "https://docs.aws.amazon.com/cloudhsm/latest/userguide/introduction.html"
+  },
+  {
+    "name": "12. AWS KMS Developer Guide",
+    "url": "https://docs.aws.amazon.com/kms/latest/developerguide/overview.html"
+  },
+  {
+    "name": "13. Amazon ECS Best Practices Guide",
+    "url": "https://docs.aws.amazon.com/AmazonECS/latest/bestpracticesguide/intro.html"
+  },
+  {
+    "name": "14. Amazon EKS Best Practices Guide",
+    "url": "https://docs.aws.amazon.com/eks/latest/best-practices/introduction.html"
+  },
+  {
+    "name": "15. Amazon ECR User Guide",
+    "url": "https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html"
+  },
+  {
+    "name": "9. AWS Verified Access User Guide",
+    "url": "https://docs.aws.amazon.com/verified-access/latest/ug/what-is-verified-access.html"
+  },
+  {
+    "name": "16. AWS WAF, Firewall Manager & Shield Advanced",
+    "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+  },
+  {
+    "name": "17. Amazon Route 53 Developer Guide",
+    "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html"
+  },
+  {
+    "name": "25.1. Scalable & Secure Multi-VPC Network Design",
+    "url": "https://docs.aws.amazon.com/whitepapers/latest/building-scalable-secure-multi-vpc-network-infrastructure/welcome.html"
+  },
+  {
+    "name": "25.2. Amazon VPC User Guide",
+    "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html"
+  },
+  {
+    "name": "25.3. Amazon VPC Transit Gateways Guide",
+    "url": "https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html"
+  },
+  {
+    "name": "27. AWS Network Firewall Developer Guide",
+    "url": "https://docs.aws.amazon.com/network-firewall/latest/developerguide/what-is-aws-network-firewall.html"
+  },
+  {
+    "name": "5. AWS Security Reference Architecture (AWS SRA)",
+    "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/welcome.html"
+  },
+  {
+    "name": "21. AWS Well-Architected Security Pillar",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html"
+  },
+  {
+    "name": "22. Operational Best Practices for NIST SP 800-172",
+    "url": "https://docs.aws.amazon.com/config/latest/developerguide/operational-best-practices-for-nist-800-172.html"
+  },
+  {
+    "name": "23.1. NIST Cybersecurity Framework (CSF) 2.0",
+    "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf"
+  },
+  {
+    "name": "23.2. Aligning to NIST CSF 2.0 in AWS Cloud",
+    "url": "https://docs.aws.amazon.com/whitepapers/latest/aligning-nist-csf-2-0-aws-cloud/welcome.html"
+  },
+  {
+    "name": "23.3. AWS Customer Responsibility Matrix (NIST CSF)",
+    "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-services-customer-responsibility-matrix-nist-csf/welcome.html"
+  },
+  {
+    "name": "24. AWS Security Hub User Guide",
+    "url": "https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html"
+  },
+  {
+    "name": "26. Remediating Noncompliant Resources with Config",
+    "url": "https://docs.aws.amazon.com/config/latest/developerguide/remediation.html"
+  },
+  {
+    "name": "36. Security & Guardrails in Amazon Bedrock",
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/security.html"
+  },
+  {
+    "name": "29. AWS Well-Architected Framework Whitepaper",
+    "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html"
+  },
+  {
+    "name": "30. Azure Landing Zones Security",
+    "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/design-area/security"
+  },
+  {
+    "name": "31. Microsoft Cloud Security Benchmark",
+    "url": "https://learn.microsoft.com/en-us/security/benchmark/azure/overview"
+  },
+  {
+    "name": "32. Azure Well-Architected Security Pillar",
+    "url": "https://learn.microsoft.com/en-us/azure/well-architected/security/"
+  },
+  {
+    "name": "37. Azure AI Security & Governance (OpenAI)",
+    "url": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/security"
+  },
+  {
+    "name": "33. Google Cloud Security Best Practices Center",
+    "url": "https://cloud.google.com/security/best-practices"
+  },
+  {
+    "name": "34. Google Cloud Well-Architected Security Pillar",
+    "url": "https://cloud.google.com/architecture/framework/security"
+  },
+  {
+    "name": "38. Google Secure AI Framework (SAIF)",
+    "url": "https://safety.google/cybersecurity-advancements/saif/"
+  },
+  {
+    "name": "Mod 1.1: Ubuntu Server Official Security Guide",
+    "url": "https://ubuntu.com/server/docs/security-introduction"
+  },
+  {
+    "name": "Mod 1.2: CIS Ubuntu Linux Benchmark",
+    "url": "https://www.cisecurity.org/benchmark/ubuntu_linux"
+  },
+  {
+    "name": "Mod 2.1: NIST SP 800-190 Container Security Guide",
+    "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-190.pdf"
+  },
+  {
+    "name": "Mod 2.2: CNCF Cloud Native Security Whitepaper",
+    "url": "https://github.com/cncf/tag-security/blob/main/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper.md"
+  },
+  {
+    "name": "Mod 3.1: HashiCorp Terraform Security Best Practices",
+    "url": "https://developer.hashicorp.com/terraform/cloud-docs/recommended-practices/part3.2"
+  },
+  {
+    "name": "Mod 3.2 (Repo 22): HashiCorp Vault Production Hardening Guide",
+    "url": "https://developer.hashicorp.com/vault/tutorials/operations/production-hardening"
+  },
+  {
+    "name": "Mod 4.1: NIST SP 800-61 Rev. 3 Incident Response Guide",
+    "url": "https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-61r3.pdf"
+  },
+  {
+    "name": "Mod 5.1: AWS Security Incident Response Guide",
+    "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-security-incident-response-guide/aws-security-incident-response-guide.pdf"
+  },
+  {
+    "name": "Mod 6.1: OWASP Top 10 for LLM Applications",
+    "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+  },
+  {
+    "name": "Mod 6.2: SLSA Supply Chain Framework v1.0",
+    "url": "https://slsa.dev/spec/v1.0/"
+  },
+  {
+    "name": "Mod 6.3 (Repo 23): GitHub Docs - Security Hardening for GitHub Actions",
+    "url": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions"
+  },
+  {
+    "name": "Mod 7.1: OWASP Smart Contract Top 10 (Live)",
+    "url": "https://scs.owasp.org/sctop10/"
+  },
+  {
+    "name": "Mod 7.2: OWASP Smart Contract Top 10 (GitHub)",
+    "url": "https://github.com/OWASP/www-project-smart-contract-top-10/blob/main/README.md"
+  },
+  {
+    "name": "Mod 7.3: FATF Virtual Assets & VASPs Guidance",
+    "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Updated-Guidance-VA-VASP.pdf"
+  },
+  {
+    "name": "41. FATF Guidance on Digital Identity",
+    "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-on-digital-identity.html"
+  },
+  {
+    "name": "42. FATF Guidance: Politically Exposed Persons (Rec 12 & 22)",
+    "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Peps-r12-r22.html"
+  },
+  {
+    "name": "43. FinCEN Customer Due Diligence (CDD) Final Rule",
+    "url": "https://www.fincen.gov/resources/statutes-and-regulations/cdd-final-rule"
+  },
+  {
+    "name": "44. FinCEN Customer Identification Program (CIP)",
+    "url": "https://www.fincen.gov/resources/statutes-and-regulations/customer-identification-program"
+  },
+  {
+    "name": "45. OFAC Framework for Compliance Commitments",
+    "url": "https://ofac.treasury.gov/media/16331/download?inline"
+  },
+  {
+    "name": "46. The FATF 40 Recommendations",
+    "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html"
+  },
+  {
+    "name": "47. FATF RBA: Virtual Assets & VASPs",
+    "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html"
+  },
+  {
+    "name": "48. FATF RBA Guidance for the Banking Sector",
+    "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Risk-based-approach-banking-sector.html"
+  },
+  {
+    "name": "49. FFIEC BSA/AML Examination Manual",
+    "url": "https://bsaaml.ffiec.gov/manual"
+  },
+  {
+    "name": "50. Wolfsberg Group Risk Assessment FAQs",
+    "url": "https://wolfsberg-group.org/resources/"
+  },
+  {
+    "name": "51. FATF Red Flag Indicators: Virtual Assets",
+    "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Virtual-assets-red-flag-indicators.html"
+  },
+  {
+    "name": "52. FATF Trade-Based Money Laundering Indicators",
+    "url": "https://www.fatf-gafi.org/en/publications/Methodsandtrends/Trade-based-money-laundering-indicators.html"
+  },
+  {
+    "name": "53. FinCEN Advisory on Ransomware Payments",
+    "url": "https://www.fincen.gov/resources/advisories/fincen-advisory-fin-2021-a004"
+  },
+  {
+    "name": "54. FinCEN Advisory on Convertible Virtual Currency",
+    "url": "https://www.fincen.gov/resources/advisories/fincen-advisory-fin-2019-a003"
+  },
+  {
+    "name": "55. FATF Guidance on Correspondent Banking (Travel Rule)",
+    "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Correspondent-banking-services.html"
+  },
+  {
+    "name": "56. FinCEN SAR Electronic Filing Instructions",
+    "url": "https://bsaefiling.fincen.treas.gov/docs/XMLUserGuide_FinCENSAR.pdf"
+  },
+  {
+    "name": "57. FinCEN CTR Electronic Filing Requirements",
+    "url": "https://bsaefiling.fincen.treas.gov/docs/XMLUserGuide_FinCENCTR.pdf"
+  },
+  {
+    "name": "58. FinCEN SAR Activity Review",
+    "url": "https://www.fincen.gov/sar-activity-review-trends-tips-issues"
+  },
+  {
+    "name": "59. FinCEN Guidance on CVC Business Models",
+    "url": "https://www.fincen.gov/resources/statutes-and-regulations/guidance/application-fincens-regulations-certain-business-models"
+  },
+  {
+    "name": "60. BSA Recordkeeping & Travel Rule (31 CFR 1010.410)",
+    "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.410"
+  },
+  {
+    "name": "61. FATF New Technologies for AML/CFT",
+    "url": "https://www.fatf-gafi.org/en/publications/Digitaltransformation/Opportunities-challenges-new-technologies-for-aml-cft.html"
+  },
+  {
+    "name": "62. PCI DSS v4.0.1 Quick Reference Guide",
+    "url": "https://docs-prv.pcisecuritystandards.org/PCI%20DSS/Supporting%20Document/PCI_DSS-QRG-v4_0_1.pdf"
+  },
+  {
+    "name": "63. NIST SP 800-63-3: Digital Identity Guidelines",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-3.pdf"
+  },
+  {
+    "name": "64. FinCEN Advisory on Cyber-Events & Cyber-Crime",
+    "url": "https://www.fincen.gov/resources/advisories/fincen-advisory-fin-2016-a005"
+  },
+  {
+    "name": "65. BIS Project Aurora – Combating Money Laundering",
+    "url": "https://www.bis.org/publ/othp66.htm"
+  }
+]
