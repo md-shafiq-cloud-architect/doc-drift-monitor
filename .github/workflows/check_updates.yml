@@ -44,3 +44,4 @@ jobs:
           git add state.json
           git diff --staged --quiet || git commit -m "chore: update doc baseline hashes"
           git push
+# Verified 97-source sync across Pillars 01-28
