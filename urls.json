@@ -386,5 +386,69 @@
   {
     "url": "https://www.cisecurity.org/benchmark/microsoft_office",
     "name": "97_CIS_Microsoft_Office_Enterprise"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/intune",
+    "name": "82_CIS_Microsoft_Intune_Defender_Antivirus"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/google_workspace",
+    "name": "83_CIS_Google_Workspace_Foundations"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/apple_macos",
+    "name": "84_CIS_Apple_macOS_27_Golden_Gate"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/microsoft_365",
+    "name": "85_CIS_Microsoft_365_Foundations"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/intune",
+    "name": "86_CIS_Microsoft_Intune_Windows_11"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/microsoft_windows_desktop",
+    "name": "87_CIS_Microsoft_Windows_11_Standalone"
+  },
+  {
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "name": "88_NIST_SP_800_207_Zero_Trust_Architecture"
+  },
+  {
+    "url": "https://csrc.nist.gov/pubs/sp/800/46/r2/final",
+    "name": "89_NIST_SP_800_46_Rev2_Telework_Remote_BYOD"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/microsoft_windows_desktop",
+    "name": "90_CIS_Microsoft_Windows_11_Enterprise"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/apple_ios",
+    "name": "91_CIS_Apple_iPadOS_26"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/apple_ios",
+    "name": "92_CIS_Apple_iPadOS_27"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/google_android",
+    "name": "93_CIS_Google_Android"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/intune",
+    "name": "94_CIS_Apple_iOS_26_iPadOS_26_Intune"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/intune",
+    "name": "95_CIS_Apple_macOS_26_Tahoe_Intune"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/google_chrome",
+    "name": "96_CIS_Google_Chrome_Enterprise_Core"
+  },
+  {
+    "url": "https://www.cisecurity.org/benchmark/microsoft_office",
+    "name": "97_CIS_Microsoft_Office_Enterprise"
   }
 ]
